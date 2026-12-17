@@ -2,7 +2,7 @@
 
 An animated cursor theme for Windows 11.
 
-**[下载 FrostRibbon-Win11.zip](https://github.com/amor-purus/FrostRibbon/raw/refs/heads/main/FrostRibbon-Win11.zip)** · v1.0.0 · 5.78 MiB · [English instructions](#english)
+**[下载 FrostRibbon-Win11.zip](https://github.com/amor-purus/FrostRibbon/raw/refs/heads/main/FrostRibbon-Win11.zip)** · v1.0.0 · 5.78 MiB · [English instructions](#english) · [美术素材许可 · CC BY 4.0](./LICENSE)
 
 黑缎带随光轻摆，冰蓝色心扣和两道交叉缝线点缀箭头。悬停在链接上时，星光会换成双环。后台运行时，箭头旁会出现一圈转动的蓝光。
 
@@ -47,3 +47,19 @@ All 17 cursors passed decoding, animation loop, hotspot and transparency checks.
 ```text
 4bcc9bfe8747ed6365d2eb04459023e905098ff35e1f499ddde5754f82c27389
 ```
+
+## 作品许可 · License
+
+《霜结》的 **17 个动态指针和 GIF 预览图** 采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。你可以分享、修改并用于商业项目。分享原作或改作时，请适当署名，提供作品和许可链接，并注明所作的改动。
+
+适用范围包括 v1.0.0 安装包内的 `Cursors/*.ani`、`Preview.gif` 和仓库中的 `FrostRibbon-Preview.gif`。安装与卸载配置文件不在此次授权范围内。授权仅涵盖发布者有权许可的部分。
+
+**署名示例 · Suggested credit**
+
+> [Frost Ribbon · 霜结](https://github.com/amor-purus/FrostRibbon) — [amor-purus](https://github.com/amor-purus) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+如果你改了配色，可以在署名后补充“已将缎带改为浅紫色”。
+
+The 17 animated cursor assets and GIF preview, including the copies in the v1.0.0 ZIP, are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them, including commercially. When sharing, give appropriate credit, link to the work and license, and indicate changes. This grant covers only rights the licensor can grant and excludes the installation and removal files.
+
+[完整许可文本 · Full license](./LICENSE)
